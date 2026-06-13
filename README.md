@@ -53,8 +53,9 @@ These placeholders should be replaced with the business's real details:
 
 - **Contact info** in `contact.html` — phone number, email, hours (and any physical address).
 - **Social links** — currently point to generic Facebook / Instagram / TikTok homepages.
-- **Imagery** — hero/collection photos load from Unsplash; swap in real product/project
-  photography for the final brand experience.
+- **Imagery** — hero/collection photos are custom AI-generated visuals stored in
+  `assets/img/` (optimized WebP, ~1.7MB total). Swap in real product/project photography
+  for the final brand experience.
 - **Contact form** — currently a front-end demo. Wire it to an email service or form
   endpoint (e.g. Formspree, Netlify Forms, or a backend) to receive submissions.
 - **Legal copy** in `terms.html` — replace the template language with finalized terms.
